@@ -5,4 +5,4 @@
 - pandas
 - yfinance
 
-![Homepage screenshot](https://github.com/haramrit09k/streamlit-stock-price/blob/main/Screen%20Shot%202021-04-13%20at%203.49.24%20AM.png)
+![Homepage screenshot](https://github.com/Sakthi29032001/Streamlit-trading-watchlist/blob/main/templates/Screenshot%202026-06-27%20155334.png)

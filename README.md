@@ -1,4 +1,4 @@
-# streamlit-stock-price
+# streamlit-trading-application-watchlist
 
 ### Python libraries used: 
 - streamlit
